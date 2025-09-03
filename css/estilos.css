@@ -1,0 +1,93 @@
+@charset "utf-8";
+.color_nav {
+    background-color: #FFBB31;
+}
+.size_jumbotron {
+    width: 100%;
+    height: 85vh;
+}
+
+.center_text {
+	position: absolute;
+  	top: 50%;
+  	left: 50%;
+  	transform: translate(-50%, -50%);
+}
+.btn_color {
+    background-color: #6DAC32;
+    color: rgba(255,249,234,1.00);
+}
+
+.background_image {
+    background-image: url(../images/fondo.jpg);
+    background-size: cover;
+}
+.bg_transparecia {
+    background-color: rgba(252,244,221,0.75);
+}
+.estilos_footer {
+  text-align: center;
+  padding: 20px;
+  background-color: #F4A4A5;
+  color: #272727;
+  font-size: 30px;
+  margin-top: 20px;
+  opacity: 0;
+}
+.centrar {
+    text-align: center;
+}
+.bg_dark {
+    background-color: rgba(22,22,22,0.54);
+}
+.bg_web {
+    background-color: #FFF5DD;
+}
+.color_titulos {
+    color: #606c38;
+    font-size: 45px;
+}
+.color_subt {
+    color: #383838;
+}
+
+.imagen_border {
+    border-radius: 25px;
+}
+.bebas-neue-regular {
+  font-family: "Bebas Neue", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+.poppins-regular {
+  font-family: "Poppins", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.color_btins {
+    color: rgba(255,255,255,1.00);
+}
+.bg_footer {
+    background-color: rgba(255,207,110,1.00);
+}
+.bg_card1 {
+    background-color: rgba(255,225,186,1.00);
+}
+
+.bg_card2 {
+    background-color: rgba(202,255,148,1.00);
+}
+.bg_card3 {
+    background-color: rgba(185,215,241,1.00);
+}
+.bg_card4 {
+    background-color: rgba(254,240,161,1.00);
+}
+.bg_cont {
+    background-color: rgba(255,208,212,1.00);
+    border-radius: 20px;
+}
+.centrar_ {
+    text-align: center;
+}
